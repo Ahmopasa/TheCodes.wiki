@@ -1,6 +1,6 @@
 # TheCodes
 
-* This repository contains two main folders known as TheCodesHomePC and TheCodesWorkPC. The purpose of these folders is to protect the codes in the folders with the same name.[`1`](#1)
+* This repository contains two main folders known as TheCodesHomePC and TheCodesWorkPC. The purpose of these folders is to protect the codes in the folders with the same name.[`1`](https://github.com/Ahmopasa/TheCodes/wiki/Homepage#foodnotes)
 
 - The structure of this repository is as follows;
   - At the top, there are two main folders named TheCodesWorkPC and TheCodesHomePC.
